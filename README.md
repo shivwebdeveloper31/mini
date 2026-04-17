@@ -75,8 +75,9 @@ project-management/
 ### 🔹 1. Clone Repository
 
 ```
-git clone https://github.com/your-username/project-management.git
-cd project-management
+git clone (https://github.com/shivwebdeveloper31/mini/tree/main)
+Frontend
+Backend
 ```
 
 ---
